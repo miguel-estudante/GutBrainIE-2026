@@ -1,6 +1,6 @@
-# GutBrainIE-2026
+# GutBrainIE-2026 NOVALINCS
 
-Solution for the GutBrainIE-2026 shared task by team NOVALINCS.
+Solution for the GutBrainIE-2026 shared task by team NOVALINCS. Code is adapted from the baseline code provided by the organizers, accessible [here](https://github.com/MMartinelli-hub/GutBrainIE_2026_Baseline).
 
 ## Requirements
 
